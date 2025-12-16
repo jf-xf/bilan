@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">计算器</string>
+    <string name="next">下一步</string>
+    <string name="previous">上一步</string>
+    <string name="lorem_ipsum">示例文本</string>
+    <string name="first_fragment_label">第一个片段</string>
+    <string name="second_fragment_label">第二个片段</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ship_types">
+        <item>航</item>
+        <item>战</item>
+        <item>航战</item>
+    </string-array>
+
+    <string-array name="affection_levels">
+        <item>爱</item>
+        <item>喜欢</item>
+        <item>友好</item>
+        <item>陌生</item>
+    </string-array>
+
+    <string-array name="axis_types">
+        <item>无</item>
+        <item>20s轴</item>
+        <item>26s轴</item>
+    </string-array>
+
+    <string-array name="buff_types">
+        <item>减少首轮CD</item>
+        <item>装填增加</item>
+    </string-array>
+
+    <string-array name="cat_types">
+        <item>减少CD</item>
+        <item>装填</item>
+    </string-array>
+</resources>

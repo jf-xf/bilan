@@ -1,31 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- 船类型 -->
     <string-array name="ship_types">
+        <item>请选择类型</item>
         <item>航</item>
         <item>战</item>
         <item>航战</item>
     </string-array>
-
+    
+    <!-- 好感度 -->
     <string-array name="affection_levels">
         <item>爱</item>
         <item>喜欢</item>
         <item>友好</item>
         <item>陌生</item>
     </string-array>
-
+    
+    <!-- Buff类型 -->
+    <string-array name="buff_types">
+        <item>请选择Buff类型</item>
+        <item>装填Buff</item>
+        <item>航空Buff</item>
+        <item>炮击Buff</item>
+        <item>雷击Buff</item>
+        <item>防空Buff</item>
+    </string-array>
+    
+    <!-- Cat类型 -->
+    <string-array name="cat_types">
+        <item>请选择猫类型</item>
+        <item>装填猫</item>
+        <item>航空猫</item>
+        <item>炮击猫</item>
+        <item>雷击猫</item>
+        <item>防空猫</item>
+    </string-array>
+    
+    <!-- 轴类型 -->
     <string-array name="axis_types">
-        <item>无</item>
+        <item>无轴</item>
         <item>20s轴</item>
         <item>26s轴</item>
     </string-array>
-
-    <string-array name="buff_types">
-        <item>减少首轮CD</item>
-        <item>装填增加</item>
+    
+    <!-- 舰载机类型 -->
+    <string-array name="plane_types">
+        <item>请选择舰载机</item>
+        <item>战斗机</item>
+        <item>鱼雷机</item>
+        <item>轰炸机</item>
+        <item>组合类型</item>
+    </string-array>
+    
+    <!-- 主炮类型 -->
+    <string-array name="main_gun_types">
+        <item>请选择主炮</item>
+        <item>普通主炮</item>
+        <item>穿甲弹</item>
+        <item>高爆弹</item>
+        <item>特殊弹</item>
     </string-array>
 
-    <string-array name="cat_types">
-        <item>减少CD</item>
-        <item>装填</item>
+    <!-- 添加到 arrays.xml -->
+    <string-array name="database_tables">
+        <item>ships</item>
+        <item>planes</item>
+        <item>main_guns</item>
+        <item>history</item>
     </string-array>
 </resources>

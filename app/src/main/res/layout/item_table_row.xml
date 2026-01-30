@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/cell_border">
+    
+    <TextView
+        android:id="@+id/tv_column1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="@dimen/padding_small"
+        android:textSize="@dimen/text_size_small"
+        android:background="@drawable/cell_border" />
+    
+    <TextView
+        android:id="@+id/tv_column2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="@dimen/padding_small"
+        android:textSize="@dimen/text_size_small"
+        android:background="@drawable/cell_border" />
+    
+    <TextView
+        android:id="@+id/tv_column3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="@dimen/padding_small"
+        android:textSize="@dimen/text_size_small"
+        android:background="@drawable/cell_border" />
+    
+    <TextView
+        android:id="@+id/tv_column4"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="@dimen/padding_small"
+        android:textSize="@dimen/text_size_small"
+        android:background="@drawable/cell_border" />
+    
+    <TextView
+        android:id="@+id/tv_column5"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="@dimen/padding_small"
+        android:textSize="@dimen/text_size_small"
+        android:background="@drawable/cell_border" />
+    
+    <TextView
+        android:id="@+id/tv_column6"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="@dimen/padding_small"
+        android:textSize="@dimen/text_size_small"
+        android:background="@drawable/cell_border" />
+    
+    <TextView
+        android:id="@+id/tv_column7"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="@dimen/padding_small"
+        android:textSize="@dimen/text_size_small"
+        android:background="@drawable/cell_border" />
+    
+    <TextView
+        android:id="@+id/tv_column8"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="@dimen/padding_small"
+        android:textSize="@dimen/text_size_small"
+        android:background="@drawable/cell_border" />
+    
+</LinearLayout>
